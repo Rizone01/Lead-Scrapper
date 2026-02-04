@@ -1,0 +1,26 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment
+.env
+.env.*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VSCode
+.vscode/
+
+# Logs
+*.log
+
+# Python caches (if any tools used)
+__pycache__/
+*.py[cod]
+
+# n8n / workflow exports - keep your JSON in repo, uncomment if you prefer to ignore
+# *.json
